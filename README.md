@@ -47,6 +47,18 @@ Experimenting with AI development harnesses, model integrations, and workflows t
 
 **Focus:** AI developer tools · LLM integration · Engineering workflows
 
+### ✨ [Liquid Bar](https://github.com/hellocloudwebdev/liquid-bar)
+
+**Exploring modern UI components and fluid interaction design.**
+
+A project focused on liquid-inspired interface design, contributing to my broader interest in building polished, responsive, and visually distinctive digital experiences.
+
+- Modern interface design and component development
+- Liquid-inspired visuals and fluid interaction concepts
+- UI refinement, usability, and visual consistency
+- Experimentation with contemporary frontend experiences
+
+**Focus:** UI Engineering · Interaction Design · Frontend Development · Visual Polish
 ### 🌐 [NewspaperNow](https://newspapernow.in)
 
 **Exploring automated research and content-publishing workflows.**
