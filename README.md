@@ -1,6 +1,6 @@
 # Hey, I'm Neeraj Singh 👋
 
-### AI Engineer · Full-Stack Developer · Open-Source Builder
+### · Full-Stack Developer · Open-Source Builder
 
 **Building AI-powered products, developer tools, and reliable software systems.**
 
